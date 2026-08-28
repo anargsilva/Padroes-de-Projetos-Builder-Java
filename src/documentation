@@ -1,0 +1,23 @@
+Builder na propria classe
+primeiro passo
+classe computador
+
+1- colocar os atributos
+
+2 -- criar o metodo builder Leia assim: "Quando alguém chamar Computador.builder(), eu vou criar e devolver um Computador."
+Por que o static no builder()? O static permite chamar o método diretamente pela classe
+
+3 -- criar os metodos para cada atributos retornando ele mesmo
+
+4-- agora o build. Ele não cria outro objeto.
+
+    Ele simplesmente diz:  "Terminei de montar o objeto. Agora me entregue o objeto que está sendo construído."
+
+    O this significa: o próprio objeto atual.
+
+5 --  criar os metodos get
+
+6 -- criar toString para exibir as informacoes do objeto
+
+7 --criar metodo para testar
+
